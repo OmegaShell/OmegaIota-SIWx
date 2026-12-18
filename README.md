@@ -1,3 +1,7 @@
+<!-- omega-reference-overview -->
+> **OmegaShell research reference:** Multi-chain authentication reference. This repository preserves upstream documentation and is maintained for evaluation in [OmegaIota](https://github.com/OmegaShell/OmegaIota). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
+<!-- end omega-reference-overview -->
+
 # Sign in with X
 
 Sign in with X describes how blockchain accounts can authenticate with off-chain services using a standardized message format.
