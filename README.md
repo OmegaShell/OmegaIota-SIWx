@@ -1,6 +1,12 @@
-<!-- omega-reference-overview -->
-> **OmegaShell research reference:** Multi-chain authentication reference. This repository preserves upstream documentation and is maintained for evaluation in [OmegaIota](https://github.com/OmegaShell/OmegaIota). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
-<!-- end omega-reference-overview -->
+<!-- omega-readiness-v1 -->
+<p><a href="https://github.com/OmegaShell/OmegaIota"><img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/omega-iota.svg" width="48" alt="OmegaIota"/></a></p>
+
+**Source reference · [OmegaIota](https://github.com/OmegaShell/OmegaIota)** · [Upstream](https://github.com/LearnWeb3DAO/siwx)
+
+Collected cryptographic identity reference; later-release evaluation, not an active login service.
+
+This repository has no separate commercial release target; readiness is tracked at the parent product. Original upstream documentation and license follow.
+<!-- end omega-readiness-v1 -->
 
 # Sign in with X
 
